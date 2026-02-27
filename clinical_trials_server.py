@@ -360,5 +360,9 @@ def csv_management_prompt() -> str:
     What would you like to do?
     """
 
+def main():
+    """Main entry point for the MCP server"""
+    mcp.run()
+
 if __name__ == "__main__":
     mcp.run()
